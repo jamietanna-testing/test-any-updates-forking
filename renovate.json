@@ -6,9 +6,6 @@
   "constraints": {
     "golang": "1.23.0"
   },
-  "env": {
-    "GOPRIVATE": "github.com/JamieTanna-Mend-testing/private-go-module-child"
-  },
   "vulnerabilityAlerts": {
     "branchTopic": "{{{datasource}}}-{{{depNameSanitized}}}-{{{vulnerabilitySeverity}}}-vulnerability",
     "prBodyDefinitions": {
