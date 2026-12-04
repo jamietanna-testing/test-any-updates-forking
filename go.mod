@@ -11,7 +11,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/s3 v1.50.0
 	github.com/aws/aws-sdk-go-v2/service/sqs v1.30.0
 	github.com/aws/aws-sdk-go-v2/service/sts v1.27.0
-	github.com/oapi-codegen/nullable v1.0.0
+	github.com/oapi-codegen/nullable v1.2.0
 	golang.org/x/net v0.52.0
 )
 
